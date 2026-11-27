@@ -69,3 +69,11 @@ export const FEATURED_PRODUCTS = [
   "grit-bin",
   "envirostep-90-litre-3x30l-recycling-bin-triple",
 ];
+
+/** The group's websites, linked from every footer. The current site is left out where it's shown. */
+export const OUR_SITES = [
+  { name: "Britannia IoT", href: "https://britanniaiot.co.uk/", blurb: "Smart bin sensors and waste collection software" },
+  { name: "Caledonia Containers", href: "https://caledoniacontainers.co.uk/", blurb: "Skip and container manufacturing and repairs" },
+  { name: "Dusty Bins", href: "https://dustybins.co.uk/", blurb: "Recycling bins, litter bins and wheelie bins" },
+  { name: "Skip Bits", href: "https://skipbits.co.uk/", blurb: "Skip and container parts, lids and bin spares" },
+];
