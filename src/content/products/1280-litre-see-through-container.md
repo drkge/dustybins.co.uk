@@ -8,7 +8,7 @@ images:
 - see-through-waste-container.png
 - 1280.jpg
 specs:
-  Capacity: 1290 Litres
+  Capacity: 1280 Litres
   Max Load: 440 kg
   Height: 1410 mm
   Width: 1380 mm
