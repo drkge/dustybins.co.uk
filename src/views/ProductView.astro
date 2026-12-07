@@ -78,7 +78,7 @@ const NONE = "None";
                   aria-label={`Show photo ${i + 1} of ${product.photos.length}`}
                   data-index={i}
                 >
-                  <ProductImage image={photo} alt="" sizes="96px" widths={[96, 192]} class="p-[4%]!" />
+                  <ProductImage image={photo} alt={`${product.name}, photo ${i + 1}`} sizes="96px" widths={[96, 192]} class="p-[4%]!" />
                 </button>
               </li>
             ))}

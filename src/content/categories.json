@@ -20,6 +20,7 @@
   {
     "id": "recycle-hub/arena-bins",
     "title": "Arena Bins",
+    "description": "Arena 95 litre recycling bin in UV stabilised MDPE, 816mm high, with colour-coded lids for general waste, paper, plastic and cans. Ask us for a quote.",
     "parent": "recycle-hub",
     "order": 40
   },
@@ -236,6 +237,7 @@
   {
     "id": "recycle-hub/grit-bins",
     "title": "Grit Bins",
+    "description": "Plastic grit bins in 200 or 400 litres and salt boxes in 21, 63 or 90 litres, for storing salt and grit by steps, car parks and entrances. Ask for a quote.",
     "parent": "recycle-hub",
     "order": 400
   },
@@ -260,12 +262,14 @@
   {
     "id": "steel-wheelie-bins/blue-planet-containers",
     "title": "Blue Planet Containers",
+    "description": "1100 litre galvanised steel recycling container printed with Blue Planet artwork that nudges people to recycle. 440 kg max load, choice of body colour.",
     "parent": "steel-wheelie-bins",
     "order": 440
   },
   {
     "id": "steel-wheelie-bins/east-access-container",
     "title": "Easy Access Container",
+    "description": "1100 and 1280 litre galvanised steel containers with a low front opening, so wheelchair users can recycle easily. 1410mm high, 1380mm wide. Ask for a quote.",
     "parent": "steel-wheelie-bins",
     "order": 450
   },
@@ -278,18 +282,21 @@
   {
     "id": "steel-wheelie-bins/four-wheeled-bins/500-litre-capacity",
     "title": "500 Litre Capacity",
+    "description": "500 litre galvanised steel wheelie bins: standard and recycling containers, 200 kg max load. 1080mm high, 1260mm wide, 720mm deep. Ask for a quote.",
     "parent": "steel-wheelie-bins/four-wheeled-bins",
     "order": 470
   },
   {
     "id": "steel-wheelie-bins/four-wheeled-bins/660-litre-capacity",
     "title": "660 Litre Capacity",
+    "description": "660 litre galvanised steel wheelie bins: standard, recycling, reverse lid and see-through containers. 1336mm high, 1380mm wide, 720mm deep. Ask for a quote.",
     "parent": "steel-wheelie-bins/four-wheeled-bins",
     "order": 480
   },
   {
     "id": "steel-wheelie-bins/four-wheeled-bins/770-litre-capacity",
     "title": "770 Litre Capacity",
+    "description": "770 litre galvanised steel wheelie bins: standard, recycling and see-through containers, 308 kg max load. 1230mm high, 1380mm wide. Ask us for a quote.",
     "parent": "steel-wheelie-bins/four-wheeled-bins",
     "order": 490
   },
@@ -309,6 +316,7 @@
   {
     "id": "steel-wheelie-bins/lightweight-steel-lid",
     "title": "Lightweight Steel Lid",
+    "description": "1100 and 1280 litre galvanised steel wheelie bins with a lightweight steel lid in place of plastic. 1410mm high, 1380mm wide, 440 kg max load on the 1100.",
     "parent": "steel-wheelie-bins",
     "order": 520
   },
@@ -321,6 +329,7 @@
   {
     "id": "steel-wheelie-bins/see-through-container",
     "title": "See-Through Container",
+    "description": "Steel recycling bins with polycarbonate windows on the front, side or both, in 660, 770, 1100 and 1280 litres, for dry mixed recycling. Ask us for a quote.",
     "parent": "steel-wheelie-bins",
     "order": 540
   },
@@ -339,6 +348,7 @@
   {
     "id": "plastic-wheelie-bins/four-wheeled-bins",
     "title": "Four Wheeled Bins",
+    "description": "Four-wheeled plastic wheelie bins by CONTENUR in 660, 770 and 1100 litres, with standard or roll top lids, for commercial waste. Choose bin and lid colours.",
     "parent": "plastic-wheelie-bins",
     "order": 570
   },
@@ -351,24 +361,28 @@
   {
     "id": "plastic-wheelie-bins/four-wheeled-bins/660-litre-capacity",
     "title": "660 Litre Capacity",
+    "description": "660 litre four-wheeled plastic wheelie bin, 264 kg max load, on 160 or 200 mm wheels. 1160mm high, 1370mm wide, 799mm deep. Choose colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/four-wheeled-bins",
     "order": 590
   },
   {
     "id": "plastic-wheelie-bins/four-wheeled-bins/770-litre-capacity",
     "title": "770 Litre Capacity",
+    "description": "770 litre four-wheeled plastic wheelie bin, 308 kg max load, on 160 or 200 mm wheels. 1323mm high, 1370mm wide, 799mm deep. Choose colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/four-wheeled-bins",
     "order": 600
   },
   {
     "id": "plastic-wheelie-bins/four-wheeled-bins/1100-litre-capacity",
     "title": "1100 Litre Capacity",
+    "description": "1100 litre four-wheeled plastic wheelie bins by CONTENUR with standard or roll top lids, 440 kg max load, on 200 mm wheels. Choose colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/four-wheeled-bins",
     "order": 610
   },
   {
     "id": "plastic-wheelie-bins/roll-top-bins",
     "title": "Roll Top Bins",
+    "description": "1100 litre four-wheeled plastic wheelie bin with a roll top lid, 440 kg max load, on 200 mm wheels. 1462mm high, 1370mm wide, 1228mm deep. Ask us for a quote.",
     "parent": "plastic-wheelie-bins",
     "order": 620
   },
@@ -381,36 +395,42 @@
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/80-litre-capacity",
     "title": "80 Litre Capacity",
+    "description": "80 litre two-wheeled plastic wheelie bin by CONTENUR, 32 kg max load. 940mm high, 447mm wide, 522mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 640
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/120-litre-capacity",
     "title": "120 Litre Capacity",
+    "description": "120 litre two-wheeled plastic wheelie bin by CONTENUR, 48 kg max load. 996mm high, 480mm wide, 554mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 650
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/140-litre-capacity",
     "title": "140 Litre Capacity",
+    "description": "140 litre two-wheeled plastic wheelie bin by CONTENUR, 56 kg max load. 1066mm high, 440mm wide, 512mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 660
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/180-litre-capacity",
     "title": "180 Litre Capacity",
+    "description": "180 litre two-wheeled plastic wheelie bin by CONTENUR, 72 kg max load. 1069mm high, 482mm wide, 711mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 670
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/240-litre-capacity",
     "title": "240 Litre Capacity",
+    "description": "240 litre two-wheeled plastic wheelie bin by CONTENUR, 96 kg max load. 1070mm high, 581mm wide, 735mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 680
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins/360-litre-capacity",
     "title": "360 Litre Capacity",
+    "description": "360 litre two-wheeled plastic wheelie bin by CONTENUR, 136 kg max load. 1095mm high, 620mm wide, 850mm deep. Mix and match bin and lid colours. Ask for a quote.",
     "parent": "plastic-wheelie-bins/two-wheeled-bins",
     "order": 690
   }

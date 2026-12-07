@@ -19,3 +19,5 @@ specs:
 ---
 
 The Envirobin 100 Cup Recycling Bin helps you recycle more cups with less hassle. Its special design allows cups to nest inside each other, taking up less space and letting you wait longer before emptying the bin.
+
+It nests up to 500 cups of 103mm diameter and holds up to 7.5 litres of leftover liquid. The bin measures 803mm high, 445mm wide and 445mm deep and is made from UV stabilised medium density polyethylene (MDPE). Quote code 81155/51 when you ask for a price.

@@ -15,3 +15,5 @@ specs:
 Efficiently collect recyclables with Leafields' Desktop Bin Range. Designed for desks, tables, and worktops, these bins make it easy to dispose of reusable materials as they become obsolete. Keep your space clutter-free and do your part for the environment.
 
 Only available in multiple of 50.
+
+Each bin holds 4.5 litres and measures 306mm wide, 121mm deep and 142mm high, small enough for a desk or worktop. Quote code 7-E24905 when you call or email for a price.

@@ -22,3 +22,5 @@ specs:
 ---
 
 **The Envirobin 100** is a split recycling bin designed for indoor use. It's ideal for busy areas with high volumes of recyclables. The bin features a hidden compartment for your bin liner and can be used individually or grouped together for easy sorting.
+
+The bin holds 100 litres across its two compartments and measures 803mm high, 445mm wide and 445mm deep. It is made from UV stabilised medium density polyethylene (MDPE). Quote code 81155/Split when you ask for a price.
