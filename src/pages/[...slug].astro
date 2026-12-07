@@ -5,10 +5,15 @@
 import type { GetStaticPaths } from "astro";
 import CategoryView from "@/views/CategoryView.astro";
 import ProductView from "@/views/ProductView.astro";
+import { DEPARTMENTS } from "@/consts";
 import { getCategories, getProducts, type Category, type Product } from "@/lib/catalog";
 
 export const getStaticPaths = (async () => {
-  const categories = await getCategories();
+  // Empty categories get no page (menus already skip them), except the
+  // departments, which the header and footer always link to.
+  const categories = (await getCategories()).filter(
+    (category) => category.products.length > 0 || DEPARTMENTS.includes(category.id),
+  );
   const products = await getProducts();
   return [
     ...categories.map((category) => ({ params: { slug: category.id }, props: { category } })),

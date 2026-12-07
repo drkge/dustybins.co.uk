@@ -26,8 +26,14 @@ export default defineConfig({
   build: { format: "directory" },
   // Astro 7 defaults to "jsx", which can drop spaces between inline elements.
   compressHTML: true,
-  // Category and product URLs match the old BigCommerce shop, so nothing needs
-  // redirecting. Shop-only pages (/cart.php, /login.php) fall through to the 404.
+  // Category and product URLs match the old BigCommerce shop. Shop-only pages
+  // (/cart.php, /login.php) fall through to the 404. Empty categories get no
+  // page, so these send their old addresses to the parent category.
+  redirects: {
+    "/plastic-wheelie-bins/food-waste-container/": "/plastic-wheelie-bins/",
+    "/plastic-wheelie-bins/four-wheeled-bins/400-litre-capacity/": "/plastic-wheelie-bins/four-wheeled-bins/",
+    "/recycle-hub/external-bins/twinbin/": "/recycle-hub/external-bins/",
+  },
   integrations: [
     sitemap({
       filter: (page) => !page.endsWith("/search/"),
