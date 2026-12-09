@@ -38,7 +38,7 @@ const description =
     ? firstParagraph
     : `${product.name}${product.specs["Capacity"] ? `, ${product.specs["Capacity"].toLowerCase()}` : ""}, from Dusty Bins. Choose your options and ask us for a quote.`);
 
-const socialImage = product.photos[0] ? (await getImage({ src: product.photos[0], format: "png", width: Math.min(1200, product.photos[0].width) })).src : undefined;
+const socialImage = product.photos[0] ? (await getImage({ src: product.photos[0], format: "jpg", background: "#ffffff", quality: 80, width: Math.min(1200, product.photos[0].width) })).src : undefined;
 
 // No Product schema: Google requires offers, reviews or a rating, and products have no listed price.
 
