@@ -74,4 +74,4 @@ extras:
 - Gold Banding
 ---
 
-Expertly designed for efficiency and convenience, the EcoArc External Recycling Bin maximizes limited space with its versatile group, side by side, or back to back installation options. Easily keep your location clean and organized while promoting sustainability with this durable recycling bin.
+Expertly designed for efficiency and convenience, the EcoArc External Recycling Bin maximises limited space with its versatile group, side by side, or back to back installation options. Easily keep your location clean and organised while promoting sustainability with this durable recycling bin.

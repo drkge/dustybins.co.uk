@@ -72,4 +72,4 @@ options:
     colour: '#702F8A'
 ---
 
-The EnviroPod Recycling Bin is a sleek and budget-friendly option for collecting a variety of recyclables and office waste. Its compact design allows it to fit against a wall or desk, while the option to pair it with other bins creates a customizable recycling hub. Ideal for offices looking for an efficient and stylish solution.
+The EnviroPod Recycling Bin is a sleek and budget-friendly option for collecting a variety of recyclables and office waste. Its compact design allows it to fit against a wall or desk, while the option to pair it with other bins creates a customisable recycling hub. Ideal for offices looking for an efficient and stylish solution.

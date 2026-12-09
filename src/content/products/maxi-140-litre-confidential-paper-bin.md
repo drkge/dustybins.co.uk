@@ -20,9 +20,9 @@ specs:
 The 140 Litre Envirobin Maxi Confidential Paper Bin is the ideal solution for securely managing large amounts of sensitive documents in your office or facility.
 
 - **Maximum Security:** This lockable bin ensures unauthorized access is prevented, keeping your confidential information safe.
-- **High-Capacity Design:** The 140-liter capacity tackles significant volumes of paper waste, perfect for busy workplaces or centralized collection points.
+- **High-Capacity Design:** The 140-litre capacity tackles significant volumes of paper waste, perfect for busy workplaces or centralized collection points.
 - **Flexible Placement:** Use it individually or link multiple units together for increased capacity needs.
 - **Effortless Maintenance:** The slam shut door with secure latch points allows for easy emptying and cleaning.
-- **Built to Last:** The robust double-walled structure and molded bolt-down points ensure exceptional durability, even in harsh environments (suitable for both indoor and outdoor use).
+- **Built to Last:** The robust double-walled structure and moulded bolt-down points ensure exceptional durability, even in harsh environments (suitable for both indoor and outdoor use).
 
 Label Included.

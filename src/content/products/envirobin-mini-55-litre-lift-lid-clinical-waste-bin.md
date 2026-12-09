@@ -14,6 +14,6 @@ specs:
   Depth: 523 mm
 ---
 
-**Perfect for Low-Volume Clinical Waste:** The 55-liter Envirobin Mini Lift Lid Bin is a compact yet powerful solution for handling clinical waste in smaller quantities. This bin boasts a built-in antimicrobial additive that fights harmful bacteria 24/7, promoting a hygienic environment. A secure double-wall lid and sack retaining feature ensure discreet and mess-free waste collection. For maximum flexibility, the bin can be used individually or grouped together with other units.
+**Perfect for Low-Volume Clinical Waste:** The 55-litre Envirobin Mini Lift Lid Bin is a compact yet powerful solution for handling clinical waste in smaller quantities. This bin boasts a built-in antimicrobial additive that fights harmful bacteria 24/7, promoting a hygienic environment. A secure double-wall lid and sack retaining feature ensure discreet and mess-free waste collection. For maximum flexibility, the bin can be used individually or grouped together with other units.
 
 Label Included.

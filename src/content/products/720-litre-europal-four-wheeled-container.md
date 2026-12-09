@@ -28,10 +28,10 @@ options:
     colour: '#B75511'
 ---
 
-Designed for high-rise buildings, Storm's EuroPal 720 and 940 containers are ideal for waste collection via chute systems. These lightweight, galvanized steel bins are built to last, with an optional lid for use in other locations. Compatible with all major comb lift vehicles in the UK, EuroPal containers offer a convenient and durable solution for waste management.
+Designed for high-rise buildings, Storm's EuroPal 720 and 940 containers are ideal for waste collection via chute systems. These lightweight, galvanised steel bins are built to last, with an optional lid for use in other locations. Compatible with all major comb lift vehicles in the UK, EuroPal containers offer a convenient and durable solution for waste management.
 
-This version emphasizes:
+This version emphasises:
 
 - The target application: high-rise buildings and chute systems
-- The key features: lightweight, galvanized steel, optional lid, compatibility with comb lifts
+- The key features: lightweight, galvanised steel, optional lid, compatibility with comb lifts
 - The overall benefit: convenient and durable waste management solution

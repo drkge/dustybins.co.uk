@@ -72,7 +72,7 @@ extras:
 
 ## Heritage Square XL Bin: Big Capacity, Classic Style
 
-The Heritage Square XL Bin offers a generous 240-liter capacity in a timeless design. Here's what makes it ideal for busy areas:
+The Heritage Square XL Bin offers a generous 240-litre capacity in a timeless design. Here's what makes it ideal for busy areas:
 
 - **Spacious Design:** Accommodates large volumes of waste, perfect for high-traffic locations or remote areas.
 - **Built to Last:** The enhanced double wall structure ensures exceptional strength and durability, even in harsh coastal environments.

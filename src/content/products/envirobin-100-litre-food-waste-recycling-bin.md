@@ -17,7 +17,7 @@ specs:
 
 A pioneer in food waste recycling, the Envirobin 100 by Leafield Environmental remains a popular classic for a reason. This robust bin tackles high-volume waste with ease, making it ideal for busy kitchens, cafeterias, or restaurants.
 
-- **Built for Efficiency:** The large 100-liter capacity and easy-access lift lid allow for effortless food scrap collection.
+- **Built for Efficiency:** The large 100-litre capacity and easy-access lift lid allow for effortless food scrap collection.
 - **Clean & Discreet:** The double-walled lid and sack retaining feature ensure mess-free operation, while the green lid with a WRAP-compliant label promotes clear waste identification.
 - **Long-lasting Durability:** The robust construction with a double wall guarantees years of reliable use.
 - **Flexible Placement:** Use it individually or combine them for a central food waste collection area.

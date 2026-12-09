@@ -19,6 +19,6 @@ specs:
 The Leafield Environmental Meridian Confidential Paper Office Recycling Bin offers a reliable solution for managing medium volumes of confidential paperwork in your office.
 
 - **Lockable for Privacy:** This bin features a lock to prevent unauthorized access, ensuring your confidential information stays protected.
-- **Medium Capacity:** The 87-liter capacity is ideal for offices that generate a moderate amount of confidential waste.
+- **Medium Capacity:** The 87-litre capacity is ideal for offices that generate a moderate amount of confidential waste.
 - **Designed for the Office:** The sleek design complements any office environment.
 Label Included.

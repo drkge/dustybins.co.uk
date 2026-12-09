@@ -23,7 +23,7 @@ options:
   - Red Flip Lid (Plastic Bottles Label)
   - Blue Flip Lid (Paper Label)
   - White Flip Lid (General Waste Label)
-  - Lime Green Flip Lid (Mixed Recyling Label)
+  - Lime Green Flip Lid (Mixed Recycling Label)
 - name: Body Colour
   choices:
   - name: Black
@@ -72,4 +72,4 @@ extras:
 - Graphic
 ---
 
-The Envirobin 135 recycling bin is designed for easy and efficient recycling in high-traffic areas such as shopping malls and schools. With a 135 litre capacity, color-coded collar, and flip-top lid, this sturdy bin is perfect for collecting recyclable waste. Use singly or in multiples for maximum recycling.
+The Envirobin 135 recycling bin is designed for easy and efficient recycling in high-traffic areas such as shopping malls and schools. With a 135 litre capacity, colour-coded collar, and flip-top lid, this sturdy bin is perfect for collecting recyclable waste. Use singly or in multiples for maximum recycling.

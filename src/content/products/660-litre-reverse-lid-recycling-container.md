@@ -46,7 +46,7 @@ The reverse lid features a specially sized opening that allows only acceptable m
 
 **Available in Various Sizes**
 
-This unique lid fits our most popular bin sizes, including 1280, 1100, 660, and 500 liters, making it a versatile solution for your recycling needs.
+This unique lid fits our most popular bin sizes, including 1280, 1100, 660, and 500 litres, making it a versatile solution for your recycling needs.
 
 **A UK Recycling Champion**
 

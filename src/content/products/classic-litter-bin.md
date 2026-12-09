@@ -75,7 +75,7 @@ This litter bin boasts a classic style that complements any outdoor environment.
 
 - **Easy Access:** The double aperture design allows for convenient "walk-by" disposal, encouraging proper waste management.
 - **Hygiene Hero:** The anti-fly poster dimpled surface helps deter pesky insects, promoting cleanliness.
-- **Customization Ready:** Two panels offer ample space for personalized labels, making waste sorting clear and efficient.
+- **Customisation Ready:** Two panels offer ample space for personalised labels, making waste sorting clear and efficient.
 - **Simple Maintenance:** The lift-off lid provides easy, all-around access to the liner for effortless maintenance.
 - **Elegant Touch:** A decorative gold band adds a touch of sophistication to the bin's design.
 - **Stable Foundation:** The plinth features molded-in stiffening ribs, eliminating the need for ground anchor plates for a secure installation.

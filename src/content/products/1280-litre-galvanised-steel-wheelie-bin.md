@@ -61,16 +61,16 @@ extras:
 - Tow Fittings
 ---
 
-**Looking for tough, customizable waste containers?** We offer a wide range of sizes to meet your needs, from 500 liters to 1280 liters. Our containers are built to last, with strong galvanized steel bodies and the option for a lightweight steel lid with a safety edge. You can also choose from a variety of colors to match your requirements.
+**Looking for tough, customisable waste containers?** We offer a wide range of sizes to meet your needs, from 500 litres to 1280 litres. Our containers are built to last, with strong galvanised steel bodies and the option for a lightweight steel lid with a safety edge. You can also choose from a variety of colours to match your requirements.
 
 **Key Features:**
 
-- **Fire-Safe Construction:** This emphasizes the container's ability to resist flames.
-- **Galvanized Steel for Durability:** This highlights the material's strength and resistance to rust.
+- **Fire-Safe Construction:** This emphasises the container's ability to resist flames.
+- **Galvanised Steel for Durability:** This highlights the material's strength and resistance to rust.
 - **Safety Edge Lid Design:** This focuses on the flattened Dutch bend's safety features.
 - **Vermin-Proof Design:** This clearly states the container's resistance to pests.
 - **EN840 Certified:** This concisely conveys compliance with the European standard.
 
 **Want even more features?** We offer extras like DIN lifting points, RFID tagging, a foot-operated lid system.
 
-**Introducing a lighter-weight, yet ultra-durable steel lid upgrade for your 1280 and 1100 liter containers!** This optional lid prioritizes user safety with smooth edges, all while maintaining a weight comparable to our standard plastic lid.
+**Introducing a lighter-weight, yet ultra-durable steel lid upgrade for your 1280 and 1100 litre containers!** This optional lid prioritises user safety with smooth edges, all while maintaining a weight comparable to our standard plastic lid.

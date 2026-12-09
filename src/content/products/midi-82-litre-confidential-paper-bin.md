@@ -17,7 +17,7 @@ specs:
 **Securely Dispose of Confidential Paperwork:** The 82 Litre Envirobin Midi Confidential Bin offers a space-saving solution for managing medium volumes of confidential documents in your office.
 
 - **Lockable for Maximum Security:** This bin features a lock to prevent unauthorized access, ensuring your confidential information remains protected.
-- **Space-Conscious Design:** The slim and compact design maximizes floor space, allowing for individual desk-side use or grouping for a centralized collection point.
+- **Space-Conscious Design:** The slim and compact design maximises floor space, allowing for individual desk-side use or grouping for a centralized collection point.
 - **Discreet and Hygienic:** The double-walled lid and sack retaining feature ensure mess-free operation, while promoting a professional aesthetic.
 - **Built to Last:** The robust construction with a double wall guarantees long-lasting durability.
 

@@ -42,7 +42,7 @@ extras:
 
 **Highly Durable Recycling Containers**
 
-Our tough recycling containers are built to last, with capacities ranging from 500 to 1280 litres. Made from galvanized steel for maximum rust protection, they're ideal for use with comb lift vehicles.
+Our tough recycling containers are built to last, with capacities ranging from 500 to 1280 litres. Made from galvanised steel for maximum rust protection, they're ideal for use with comb lift vehicles.
 
 **Choose Your Lid Configuration**
 

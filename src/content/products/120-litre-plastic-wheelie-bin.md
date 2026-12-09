@@ -62,8 +62,8 @@ CONTENUR rear-loading containers are built to impress. They combine functionalit
 
 **Features:**
 
-- **Ergonomic and Aesthetic Design:** CONTENUR containers with rear-loading design prioritize both user comfort and visual appeal in every component.
-- **Durable and Sustainable Materials:** Manufactured using solid-colored, high-density polyethylene (HDPE) through an injection molding process. This HDPE is UV and water stabilized for extended lifespan.
+- **Ergonomic and Aesthetic Design:** CONTENUR containers with rear-loading design prioritise both user comfort and visual appeal in every component.
+- **Durable and Sustainable Materials:** Manufactured using solid-coloured, high-density polyethylene (HDPE) through an injection moulding process. This HDPE is UV and water stabilised for extended lifespan.
 - **Eco-Friendly Construction:** Made with recyclable and environmentally friendly materials.
 - **Safe Pigments:** No heavy metals are used in the pigments, ensuring safety and environmental responsibility.
 

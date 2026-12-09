@@ -70,4 +70,4 @@ options:
     colour: '#702F8A'
 ---
 
-The M-T Cup Bin is a practical solution for collecting cups from water coolers and automatic hot drink vending machines. Keep your workplace clean and organized with this specially designed bin. Efficient and convenient for all office spaces.
+The M-T Cup Bin is a practical solution for collecting cups from water coolers and automatic hot drink vending machines. Keep your workplace clean and organised with this specially designed bin. Efficient and convenient for all office spaces.

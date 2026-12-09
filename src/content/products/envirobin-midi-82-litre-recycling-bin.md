@@ -79,4 +79,4 @@ extras:
 - A4 Signage Kit
 ---
 
-The Envirobin Midi Recycling Bin from Leafield Environmental is a versatile 82 litre capacity bin for office recycling. Choose from various lid options to match your recycling needs, including a lift lid for food waste. WRAP compliant colors and labels make it easy to recycle in any environment.
+The Envirobin Midi Recycling Bin from Leafield Environmental is a versatile 82 litre capacity bin for office recycling. Choose from various lid options to match your recycling needs, including a lift lid for food waste. WRAP compliant colours and labels make it easy to recycle in any environment.

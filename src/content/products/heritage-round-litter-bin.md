@@ -70,7 +70,7 @@ extras:
 The Heritage Round Bin seamlessly blends classic design with practical features, making it ideal for various settings.
 
 - **Enduring Design:** This bin boasts a timeless look that complements any environment.
-- **Effortless Disposal:** The double aperture allows for easy "walk-by" waste disposal, minimizing mess and promoting convenience.
+- **Effortless Disposal:** The double aperture allows for easy "walk-by" waste disposal, minimising mess and promoting convenience.
 - **Secure Closure:** The bin features a secure key lock to prevent tampering and keep waste contained.
 - **Easy Maintenance:** The lift-off lid provides full access to the liner for hassle-free emptying.
 - **Stable and Secure:** The integrated ballast cartridge ensures stability, even in windy conditions. (Ballast, such as sand or gravel, may need to be purchased separately).

@@ -17,7 +17,7 @@ specs:
 
 The Envirobank Split 180 Cup Bin offers a unique solution for efficient coffee cup recycling in any location. This innovative bin features two separate compartments with double-hole apertures, allowing you to collect both plastic and paper cups simultaneously.
 
-- **Multi-Stream Recycling:** Separate waste streams for a more organized and efficient recycling process.
+- **Multi-Stream Recycling:** Separate waste streams for a more organised and efficient recycling process.
 - **Effortless Emptying:** The front-opening design eliminates the need for lifting, making emptying a breeze.
 - **Built to Endure:** The robust construction with a patented honeycomb double-wall structure and a heavy-duty lock ensures long-lasting durability, indoors or outdoors.
 - **Secure & Clean:** The slam shut door with secure latch points keeps waste contained, while the dimpled surface deters unwanted posters.

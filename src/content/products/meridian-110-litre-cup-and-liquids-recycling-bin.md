@@ -19,9 +19,9 @@ specs:
 
 Leafield Environmental's Meridian 110 Double Liquids bin is a champion for space-saving and efficient recycling in your office.
 
-- **Double Duty Design:** This bin cleverly combines 77 liters of designated dry waste capacity with a separate 9.5-liter compartment for liquid waste, eliminating the need for extra bins.
+- **Double Duty Design:** This bin cleverly combines 77 litres of designated dry waste capacity with a separate 9.5-litre compartment for liquid waste, eliminating the need for extra bins.
 - **Space-Saving Design:** The slim profile allows for comfortable placement in corridors or other narrow areas without compromising accessibility.
 - **Free Signage Kit Included:** A3 signage kit (poster not included) is included to promote proper waste disposal and encourage recycling participation.
-- **Interchangeable Lids:** The interchangeable lids offer flexibility for customizing the bin to your specific waste collection needs.
+- **Interchangeable Lids:** The interchangeable lids offer flexibility for customising the bin to your specific waste collection needs.
 
 Label Included.

@@ -19,7 +19,7 @@ specs:
 The 100 Litre Envirobin Confidential Paper Bin offers a secure and efficient solution for handling large volumes of confidential documents in your office.
 
 - **Lockable for Maximum Security:** This bin features a lock to prevent unauthorized access, ensuring your confidential information remains protected.
-- **High-Capacity Design:** The 100-liter capacity tackles large amounts of paper waste, making it ideal for busy departments or shared office spaces.
+- **High-Capacity Design:** The 100-litre capacity tackles large amounts of paper waste, making it ideal for busy departments or shared office spaces.
 - **Discreet and Secure:** The sack retaining feature and double-walled lid ensure a clean and professional look while concealing contents.
 - **Built to Last:** The robust double-walled construction guarantees long-lasting durability.
 

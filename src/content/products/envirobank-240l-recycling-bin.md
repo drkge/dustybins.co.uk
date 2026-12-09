@@ -80,4 +80,4 @@ extras:
 - Gold Banding
 ---
 
-The Envirobank Recycling Bin Range is perfect for high volume recycling in busy areas. Designed for single or multiple use, it offers a range of color-coded apertures that conform to WRAP guidelines, making it easy to collect various waste streams such as cans, newspapers, plastic bags, and clothing. A trusted and popular choice for "Recycling on the Go" schemes.
+The Envirobank Recycling Bin Range is perfect for high volume recycling in busy areas. Designed for single or multiple use, it offers a range of colour-coded apertures that conform to WRAP guidelines, making it easy to collect various waste streams such as cans, newspapers, plastic bags, and clothing. A trusted and popular choice for "Recycling on the Go" schemes.

@@ -82,4 +82,4 @@ options:
     colour: '#702F8A'
 ---
 
-Introducing the EnviroStep Recycling Bin Range - a hygienic solution for waste separation and recycling. Designed for washrooms, kitchens, and food halls, these pedal operated bins feature WRAP recommended icons and color-coded labels for easy waste segregation. Simplify waste processing and recycling with the EnviroStep bins.
+Introducing the EnviroStep Recycling Bin Range - a hygienic solution for waste separation and recycling. Designed for washrooms, kitchens, and food halls, these pedal operated bins feature WRAP recommended icons and colour-coded labels for easy waste segregation. Simplify waste processing and recycling with the EnviroStep bins.

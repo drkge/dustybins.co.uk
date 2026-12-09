@@ -15,10 +15,10 @@ specs:
   Depth: 333 mm
 ---
 
-**Double the Recycling Power, Minimize the Footprint:** The EnviroStack Crisp Packet Recycling Bin 104, designed by Leafield Environmental, offers a space-saving solution for dual waste collection.
+**Double the Recycling Power, Minimise the Footprint:** The EnviroStack Crisp Packet Recycling Bin 104, designed by Leafield Environmental, offers a space-saving solution for dual waste collection.
 
-- **Two Generous Compartments:** This bin features two 52-liter units, perfect for separating and recycling different types of waste.
-- **Space Efficient Design:** The slim profile minimizes floor space, making it ideal for offices, break rooms, or any environment with limited room.
+- **Two Generous Compartments:** This bin features two 52-litre units, perfect for separating and recycling different types of waste.
+- **Space Efficient Design:** The slim profile minimises floor space, making it ideal for offices, break rooms, or any environment with limited room.
 - **Flexible Use:** The bin can be used independently or grouped with other units for a more comprehensive recycling system.
 - **Effortless Maintenance:** Emptying is a breeze thanks to the base tipping recesses. The sack retention system ensures a clean and discreet experience, with the option for bag-less use as well.
 

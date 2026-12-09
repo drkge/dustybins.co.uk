@@ -43,5 +43,5 @@ Leafield Environmental's Octaplus Maxi is a hard-wearing litter bin built to han
 - **Universal Appeal:** Suitable for both indoor and outdoor use, making it a versatile waste management solution.
 - **Easy Waste Disposal:** Four-way apertures allow users to discard waste from any direction, promoting convenience.
 - **Secure Storage:** Tamper-resistant locking keeps contents safe and discourages misuse.
-- **Liners Made Easy:** While liners are not included as standard, you can easily add a plastic or steel liner (sold separately) for a customized waste management system.
+- **Liners Made Easy:** While liners are not included as standard, you can easily add a plastic or steel liner (sold separately) for a customised waste management system.
 - **Effortless Emptying:** The lift-off lid provides easy access for hassle-free emptying.

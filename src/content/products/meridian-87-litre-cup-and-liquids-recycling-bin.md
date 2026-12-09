@@ -19,9 +19,9 @@ specs:
 
 The Meridian 87 double liquids recycling bin, designed by Leafield Environmental, offers a space-saving solution for streamlined waste management in your office.
 
-- **Dual Waste Streams:** This versatile bin efficiently sorts dry recyclables (61 liters) and liquid waste (7.5 liters) in one convenient unit, reducing the need for separate bins.
+- **Dual Waste Streams:** This versatile bin efficiently sorts dry recyclables (61 litres) and liquid waste (7.5 litres) in one convenient unit, reducing the need for separate bins.
 - **Space-Saving Design:** The slim profile allows for comfortable placement in corridors or other narrow areas without compromising accessibility.
 - **Free Signage Kit Included:** A3 signage kit (poster not included) is included to promote proper waste disposal and encourage recycling participation.
-- **Interchangeable Lids:** The interchangeable lids offer flexibility for customizing the bin to your specific waste collection needs.
+- **Interchangeable Lids:** The interchangeable lids offer flexibility for customising the bin to your specific waste collection needs.
 
 Label Included.

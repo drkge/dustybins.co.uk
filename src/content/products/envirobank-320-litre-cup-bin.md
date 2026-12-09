@@ -20,6 +20,6 @@ specs:
 - **Double-Aperture Design:** The double-hole aperture accommodates both plastic and paper coffee cups.
 - **Suitable for Any Location:** This versatile bin can be used indoors or outdoors, making it ideal for various settings.
 - **Clean & Poster-Free:** The dimpled surface discourages the application of unwanted posters, maintaining a clean aesthetic.
-- **Customizable Waste Collection:** The bin is sold empty, allowing you to choose the optional extras that best suit your waste collection needs.
+- **Customisable Waste Collection:** The bin is sold empty, allowing you to choose the optional extras that best suit your waste collection needs.
 
-Lable Included.
+Label Included.

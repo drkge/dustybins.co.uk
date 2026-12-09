@@ -78,4 +78,4 @@ extras:
 - Bin Lock
 ---
 
-Expertly designed and compact, the 55 Litre Envirobin Mini Recycling Bin is ideal for office or personal use. Its easy-to-remove lid and WRAP compliant colors and labels make it convenient to use, while customisable options for colors, logos, and branding allow for a personalized touch.
+Expertly designed and compact, the 55 Litre Envirobin Mini Recycling Bin is ideal for office or personal use. Its easy-to-remove lid and WRAP compliant colours and labels make it convenient to use, while customisable options for colours, logos, and branding allow for a personalised touch.

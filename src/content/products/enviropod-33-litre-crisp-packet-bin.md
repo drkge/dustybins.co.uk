@@ -13,7 +13,7 @@ specs:
   Depth: 274 mm
 ---
 
-**Maximize Recycling in Minimal Space:** The Enviropod 33 is a stylish and economical recycling bin designed to fit seamlessly into any environment. Its compact size and flat back allow it to stand discreetly against a wall or desk, without sacrificing functionality.
+**Maximise Recycling in Minimal Space:** The Enviropod 33 is a stylish and economical recycling bin designed to fit seamlessly into any environment. Its compact size and flat back allow it to stand discreetly against a wall or desk, without sacrificing functionality.
 
 - **Space-Saving Design:** The small footprint makes it ideal for areas with limited space.
 - **Stylish & Functional:** Combines a sleek design with a user-friendly open aperture for easy waste disposal.

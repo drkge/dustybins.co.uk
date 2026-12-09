@@ -27,7 +27,7 @@ extras:
 
 The Smart E-Monarch bin is a champion for the environment and your wallet. Here's what makes it a smart choice:
 
-- **Made from Recycled Champions:** This bin is crafted from 100% recycled plastic, including chipped bits from bins that have reached their end-of-life. The unique mottled appearance is a badge of its eco-friendly heritage (color may vary).
+- **Made from Recycled Champions:** This bin is crafted from 100% recycled plastic, including chipped bits from bins that have reached their end-of-life. The unique mottled appearance is a badge of its eco-friendly heritage (colour may vary).
 - **Budget-Friendly Hero:** Enjoy exceptional value without sacrificing functionality.
 - **Double Duty:** This versatile bin is perfect for any space, both indoors and outdoors.
 - **Convenient Disposal:** The "walk-by" access design encourages proper waste disposal.

@@ -33,4 +33,4 @@ Our Salt/Grit Box is a tough and dependable storage solution, perfect for both i
 - **Adjustable Flow Rate:** Easily control the amount of salt or grit dispensed, adapting to different grades and weather conditions.
 - **Moisture-Proof Design:** The secure lid keeps moisture out, ensuring your salt or grit stays dry and ready to use.
 - **Multipurpose Use:** This versatile box can also store other supplies year-round.
-- **Personalized Touch:** Add a custom label using the designated recess (labels sold separately) for easy identification.
+- **Personalised Touch:** Add a custom label using the designated recess (labels sold separately) for easy identification.

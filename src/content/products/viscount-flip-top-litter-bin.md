@@ -41,7 +41,7 @@ extras:
 
 **Viscount Flip-Top Litter Bin: Effortless Waste Management in Style**
 
-Maintain a clean and organized environment with the Viscount Flip-Top Litter Bin. This bin's simple design blends seamlessly with various indoor and outdoor locations, making it a versatile choice.
+Maintain a clean and organised environment with the Viscount Flip-Top Litter Bin. This bin's simple design blends seamlessly with various indoor and outdoor locations, making it a versatile choice.
 
 **Key Features for Easy Use:**
 

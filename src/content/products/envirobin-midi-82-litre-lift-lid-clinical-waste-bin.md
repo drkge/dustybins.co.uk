@@ -14,6 +14,6 @@ specs:
   Depth: 541 mm
 ---
 
-**Manage medium-volume clinical waste hygienically** with the robust 82-liter Envirobin Midi Lift Lid Bin. This bin provides continuous 24/7 protection from harmful bacteria thanks to its built-in antimicrobial additive, ensuring a safe environment for healthcare professionals. The double-walled lid offers superior strength and durability, while the sack retaining feature keeps waste discreetly contained. For maximum flexibility, the bin can be used independently or combined with other units.
+**Manage medium-volume clinical waste hygienically** with the robust 82-litre Envirobin Midi Lift Lid Bin. This bin provides continuous 24/7 protection from harmful bacteria thanks to its built-in antimicrobial additive, ensuring a safe environment for healthcare professionals. The double-walled lid offers superior strength and durability, while the sack retaining feature keeps waste discreetly contained. For maximum flexibility, the bin can be used independently or combined with other units.
 
 Label Included.

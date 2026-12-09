@@ -70,8 +70,8 @@ options:
     colour: '#702F8A'
 ---
 
-The EnviroStack Stacking Recycling Bin is perfect for small offices looking to increase recycling rates. Available in 32 or 52 Litre capacity, its versatile design allows for customizable stacking to fit your needs. Its sleek design and WRAP color schemes make it easy for users to understand and minimize contamination.
+The EnviroStack Stacking Recycling Bin is perfect for small offices looking to increase recycling rates. Available in 32 or 52 Litre capacity, its versatile design allows for customisable stacking to fit your needs. Its sleek design and WRAP colour schemes make it easy for users to understand and minimise contamination.
 
-These stacks can be used in conjuction with 32 Litre Upper Stack EnviroStack and Lower Bin to increase its capacity.
+These stacks can be used in conjunction with 32 Litre Upper Stack EnviroStack and Lower Bin to increase its capacity.
 
 Does not include lower and upper bin components.

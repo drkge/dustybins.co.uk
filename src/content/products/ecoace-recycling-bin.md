@@ -79,4 +79,4 @@ options:
     colour: '#702F8A'
 ---
 
-Introducing the EcoAce Recycling Bin, available in three sizes (41, 52, or 62 litres) to fit your office or classroom needs. With a range of lid colors and handle options, this budget-friendly solution is perfect for increasing recycling rates. WRAP compliant labels included, with the option for custom labels.
+Introducing the EcoAce Recycling Bin, available in three sizes (41, 52, or 62 litres) to fit your office or classroom needs. With a range of lid colours and handle options, this budget-friendly solution is perfect for increasing recycling rates. WRAP compliant labels included, with the option for custom labels.

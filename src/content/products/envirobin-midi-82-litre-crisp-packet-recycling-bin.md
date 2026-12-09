@@ -17,7 +17,7 @@ specs:
 **Specially designed for Crisp Packets:** The Leafield Environmental 82 Litre Envirobin Midi Crisp Packet Recycling Bin is a powerful and space-saving solution for medium-volume crisp packet collection.
 
 - **Target Crisp Packets:** This bin is ideal for offices, break rooms, and other areas where crisp packets are a common waste item.
-- **Space Efficient Design:** The slimline design maximizes floor space, allowing for individual desk-side use or grouping for a centralized recycling station.
+- **Space Efficient Design:** The slimline design maximises floor space, allowing for individual desk-side use or grouping for a centralized recycling station.
 - **Clean and Discreet:** The open aperture allows for easy disposal, while the double-walled lid and sack retaining feature ensure a mess-free experience.
 - **Built to Last:** This bin boasts robust construction with a double-walled lid for long-lasting durability.
 

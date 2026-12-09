@@ -16,7 +16,7 @@ specs:
   Depth: 333 mm
 ---
 
-**Triple the Recycling Power in a Compact Footprint:** The EnviroStack Crisp Packet Recycling Bin 96 by Leafield Environmental offers a unique solution for multi-waste recycling in tight spaces. This innovative bin combines three 32-liter units, allowing you to sort and recycle different waste streams efficiently.
+**Triple the Recycling Power in a Compact Footprint:** The EnviroStack Crisp Packet Recycling Bin 96 by Leafield Environmental offers a unique solution for multi-waste recycling in tight spaces. This innovative bin combines three 32-litre units, allowing you to sort and recycle different waste streams efficiently.
 
 - **Space-Saving Design:** The slim and compact design takes up minimal floor space, making it ideal for offices, break rooms, or anywhere with limited room.
 - **Multi-Waste Ready:** Sort and recycle a variety of waste items with its three compartments.
