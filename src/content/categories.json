@@ -3,7 +3,13 @@
     "id": "skip-parts-and-services",
     "title": "Skip Parts and Services",
     "description": "Skip and container parts and services. Get in touch and tell us what you need.",
-    "order": 10
+    "order": 10,
+    "intro": [
+      "Skips and large containers work hard, and parts wear out. When a roller seizes, a hinge cracks or a lifting lug is damaged, a replacement part gets the container back into service far quicker and cheaper than buying a new one.",
+      "We can source the common wearing parts for skips and containers, including skip rollers, hinges, lifting lugs and lids. Tell us the type of container you run and the part you need, or send us a photo of it, and we will find the right match and give you a price.",
+      "For the full range, with part codes and measurements, visit our sister site [Skip Bits](https://skipbits.co.uk/), which specialises in skip and container parts, lids and bin spares.",
+      "Not sure what you need? Call or email us and we will help you work it out."
+    ]
   },
   {
     "id": "recycle-hub",
@@ -264,7 +270,13 @@
     "title": "Blue Planet Containers",
     "description": "1100 litre galvanised steel recycling container printed with Blue Planet artwork that nudges people to recycle. 440 kg max load, choice of body colour.",
     "parent": "steel-wheelie-bins",
-    "order": 440
+    "order": 440,
+    "intro": [
+      "Blue Planet containers are 1100 litre galvanised steel recycling bins made by Storm. Each one carries bold artwork showing the effect waste has on the natural world, a simple visual cue that encourages people to put their recycling in the right bin.",
+      "Underneath the graphic is a strong steel front panel, so the container is as tough as any standard steel bin, and a specially designed lid helps keep the recycling free from contamination. Galvanised steel resists rust and stands up to years of outdoor use, which makes these bins a good fit for schools, offices, retail parks, housing developments and public spaces.",
+      "The container holds up to 440 kg and measures 1410 mm high, 1000 mm wide and 1380 mm deep. You can choose the body colour (blue, red, green, yellow, black, brown or plain galvanised) and add tow fittings, a lid lock and DIN lifting points.",
+      "Get in touch for a quote, or to talk through the right setup for your site."
+    ]
   },
   {
     "id": "steel-wheelie-bins/east-access-container",
@@ -384,7 +396,13 @@
     "title": "Roll Top Bins",
     "description": "1100 litre four-wheeled plastic wheelie bin with a roll top lid, 440 kg max load, on 200 mm wheels. 1462mm high, 1370mm wide, 1228mm deep. Ask us for a quote.",
     "parent": "plastic-wheelie-bins",
-    "order": 620
+    "order": 620,
+    "intro": [
+      "Roll top bins are 1100 litre four-wheeled plastic wheelie bins with a lid that rolls back over the body instead of lifting up. This makes them easy to fill in bin stores, under canopies and in other spots with limited headroom.",
+      "Our roll top bins are made by CONTENUR from injection-moulded high-density polyethylene, stabilised against UV light and water damage. The material is recyclable and the pigments contain no heavy metals. They are certified to the European standard EN 840-2, carry CE marking and are UN certified for transporting hazardous materials.",
+      "Each bin holds up to 440 kg, runs on 200 mm wheels and measures 1462 mm high, 1370 mm wide and 1228 mm deep. The body and lid are each available in nine colours, so you can colour-code waste streams or match your site.",
+      "Ask us for a quote, including for larger orders."
+    ]
   },
   {
     "id": "plastic-wheelie-bins/two-wheeled-bins",

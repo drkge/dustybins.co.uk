@@ -14,6 +14,8 @@ export type Category = {
   href: string;
   title: string;
   description?: string;
+  /** Longer text shown below the products, one string per paragraph. */
+  intro?: string[];
   order: number;
   parent?: Category;
   children: Category[];
@@ -62,6 +64,7 @@ async function load(): Promise<Catalog> {
     href: `/${entry.id}/`,
     title: entry.data.title,
     description: entry.data.description,
+    intro: entry.data.intro,
     order: entry.data.order,
     children: [],
     products: [],

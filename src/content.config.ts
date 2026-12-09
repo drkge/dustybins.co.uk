@@ -16,6 +16,8 @@ const categories = defineCollection({
     parent: categoryPath.optional(),
     /** One or two sentences: shown under the heading and used as the meta description. */
     description: z.string().optional(),
+    /** Longer text shown below the products, one string per paragraph. Links: [text](https://...). */
+    intro: z.array(z.string()).optional(),
     /** Position among its siblings (lower comes first). */
     order: z.number(),
   }),

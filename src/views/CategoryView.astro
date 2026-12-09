@@ -41,6 +41,16 @@ const description =
     ? `${category.title}${inDepartment} from Dusty Bins: ${plural(products.length, "product")} to choose from. Ask us for a quote.`
     : `${category.title}${inDepartment} from Dusty Bins. Get in touch and we'll help you find the right bin.`);
 
+// Escape the text, then turn [text](https://...) or [text](/path/) into links.
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const linkify = (s: string) =>
+  escapeHtml(s).replace(
+    /\[([^\]]+)\]\(((?:https:\/\/|\/)[^\s)]+)\)/g,
+    '<a href="$2" class="font-semibold text-brand-700 underline hover:text-ink">$1</a>',
+  );
+const intro = (category.intro ?? []).map(linkify);
+
 const trail = [{ name: "Home", href: "/" }, ...chain.map((c) => ({ name: c.title, href: c.href }))];
 
 const itemList = {
@@ -136,6 +146,19 @@ const showTree = stockedChildren(department).length > 0;
               </a>
             </div>
           </div>
+        )
+      }
+
+      {
+        intro.length > 0 && (
+          <section aria-labelledby="about-heading" class="mt-12 max-w-3xl">
+            <h2 id="about-heading" class="display text-2xl">About {category.title}</h2>
+            <div class="mt-4 space-y-4 text-stone-700">
+              {intro.map((paragraph) => (
+                <p set:html={paragraph} />
+              ))}
+            </div>
+          </section>
         )
       }
 
