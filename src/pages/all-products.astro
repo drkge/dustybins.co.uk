@@ -36,7 +36,7 @@ const departmentsOf = (product: (typeof products)[number]) =>
                 <input type="radio" name="department" value={department.id} checked={i === 0} class="peer sr-only" />
                 <span class="inline-flex items-center gap-1.5 rounded-full border border-stone-300 bg-white px-4 py-2 text-sm font-semibold peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-brand-600 hover:border-ink">
                   {department.title}
-                  <span class="font-normal opacity-60">{department.products.length}</span>
+                  <span class="font-normal opacity-80">{department.products.length}</span>
                 </span>
               </label>
             ))
@@ -52,7 +52,7 @@ const departmentsOf = (product: (typeof products)[number]) =>
       {
         products.map((product, i) => (
           <div class="contents" data-departments={departmentsOf(product)}>
-            <ProductCard product={product} loading={i < 5 ? "eager" : "lazy"} />
+            <ProductCard product={product} loading={i < 5 ? "eager" : "lazy"} headingLevel={2} />
           </div>
         ))
       }

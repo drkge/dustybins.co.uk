@@ -20,7 +20,7 @@ const departments = (await getDepartments()).map((department) => ({
 }));
 ---
 
-<div class="hidden bg-ink text-sm text-stone-300 md:block">
+<aside aria-label="Contact details" class="hidden bg-ink text-sm text-stone-300 md:block">
   <div class="wrap flex h-9 items-center justify-between">
     <p>Recycling, litter &amp; wheelie bins · Coatbridge, delivering UK-wide</p>
     <div class="flex items-center gap-6">
@@ -34,7 +34,7 @@ const departments = (await getDepartments()).map((department) => ({
       </a>
     </div>
   </div>
-</div>
+</aside>
 
 <header class="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
   <div class="wrap flex h-20 items-center gap-4 lg:gap-6">
@@ -98,7 +98,7 @@ const departments = (await getDepartments()).map((department) => ({
     >
       <Icon name="lucide:search" class="size-5" />
     </a>
-    <form action="/search/" method="get" role="search" class="ml-auto hidden md:block lg:hidden xl:block">
+    <form action="/search/" method="get" role="search" aria-label="Search the catalogue" class="ml-auto hidden md:block lg:hidden xl:block">
       <label class="relative block">
         <span class="sr-only">Search products</span>
         <Icon name="lucide:search" class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-stone-400" />
@@ -139,7 +139,7 @@ const departments = (await getDepartments()).map((department) => ({
 
   <div id="mobile-menu" class="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-stone-200 bg-white lg:hidden" hidden>
     <nav aria-label="Mobile" class="wrap py-4">
-      <form action="/search/" method="get" role="search" class="md:hidden">
+      <form action="/search/" method="get" role="search" aria-label="Search the catalogue" class="md:hidden">
         <label class="relative block">
           <span class="sr-only">Search products</span>
           <Icon name="lucide:search" class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-stone-400" />
