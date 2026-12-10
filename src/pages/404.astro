@@ -31,3 +31,13 @@ import { TEL_HREF, BUSINESS } from "@/consts";
     </div>
   </div>
 </BaseLayout>
+
+<script is:inline>
+  // Start a search with the words from the address that wasn't found.
+  (function () {
+    var path = location.pathname.replace(/\/+$/, "");
+    var words = decodeURIComponent(path.split("/").pop() || "").replace(/[-_]+/g, " ").replace(/\.(html?|php)$/, "").trim();
+    var input = document.getElementById("q404");
+    if (input && words) input.value = words;
+  })();
+</script>
