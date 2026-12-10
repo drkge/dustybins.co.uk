@@ -34,7 +34,12 @@
     "id": "recycle-hub/general-waste-bins",
     "title": "General Waste Bins",
     "parent": "recycle-hub",
-    "order": 50
+    "order": 50,
+    "intro": [
+      "Every workplace needs somewhere to put the rubbish that cannot be recycled. A well-placed general waste bin, clearly marked and sitting next to your recycling bins, stops people putting general waste into the recycling and keeps those streams clean.",
+      "Most of the bins here can be ordered with a general waste lid and a large open aperture, so they match the recycling bins next to them. Choose the size to suit the space, from compact indoor bins to larger units for busy corridors, canteens and receptions.",
+      "Not sure which bin is right? Call or email us and we will help you choose."
+    ]
   },
   {
     "id": "recycle-hub/glass-recycling-bins",
@@ -58,7 +63,12 @@
     "id": "recycle-hub/mixed-recycling-bins",
     "title": "Mixed Recycling Bins",
     "parent": "recycle-hub",
-    "order": 90
+    "order": 90,
+    "intro": [
+      "A mixed recycling bin collects paper, card, plastic bottles and cans together in one bin. It is the simplest way to start recycling at work, and it suits sites where your waste contractor collects mixed (co-mingled) recycling.",
+      "Most of the bins here come with a choice of coloured lids and aperture shapes, so you can set one up for mixed recycling now and add separate paper, plastic or can bins later. Pair them with a general waste bin so people always have the right place to put things.",
+      "Not sure which bin is right? Call or email us and we will help you choose."
+    ]
   },
   {
     "id": "recycle-hub/paper-recycling-bins",
