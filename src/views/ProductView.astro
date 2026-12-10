@@ -50,6 +50,7 @@ const NONE = "None";
   title={product.title ?? product.name}
   description={description}
   image={socialImage}
+  imageAlt={product.name}
   schema={[breadcrumbList(trail)]}
 >
   <div class="wrap pt-8">
@@ -89,10 +90,10 @@ const NONE = "None";
         /* Full-size versions for the thumbnails to swap in. */
         product.photos.length > 1 && (
           <template data-photos>
-            {product.photos.map((photo) => (
+            {product.photos.map((photo, i) => (
               <ProductImage
                 image={photo}
-                alt={product.name}
+                alt={i === 0 ? product.name : `${product.name}, photo ${i + 1}`}
                 sizes="(min-width: 640px) 480px, 100vw"
                 widths={[360, 480, 720, 960, 1200]}
               />
@@ -262,6 +263,7 @@ const NONE = "None";
     if (!full) return;
     main.srcset = full.srcset;
     main.src = full.src;
+    main.alt = full.alt;
     main.style.cssText = full.style.cssText;
     for (const other of thumbs.querySelectorAll("button")) other.setAttribute("aria-pressed", String(other === button));
   });
