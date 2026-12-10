@@ -12,11 +12,13 @@ interface Props {
   image?: string;
   /** Describes the social image for people who can't see it. Defaults to the page title for a custom image. */
   imageAlt?: string;
+  /** Pixel size of a custom social image, when it is known. */
+  imageSize?: { width: number; height: number };
   schema?: Record<string, any>[];
   noindex?: boolean;
 }
 
-const { title, description = SITE_DESCRIPTION, image = OG_IMAGE.src, imageAlt, schema = [], noindex = false } = Astro.props;
+const { title, description = SITE_DESCRIPTION, image = OG_IMAGE.src, imageAlt, imageSize, schema = [], noindex = false } = Astro.props;
 
 // Google cuts titles at about 60 characters, so drop the site name rather than the end of the title.
 const pageTitle =
@@ -28,6 +30,7 @@ const pageTitle =
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site).href;
 const isDefaultImage = image === OG_IMAGE.src;
+const socialImageSize = isDefaultImage ? OG_IMAGE : imageSize;
 const socialImageAlt = imageAlt ?? (isDefaultImage ? OG_IMAGE.alt : title);
 
 const organization = {
@@ -153,8 +156,8 @@ const jsonLd = {
 <meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={socialImage} />
-{isDefaultImage && <meta property="og:image:width" content={String(OG_IMAGE.width)} />}
-{isDefaultImage && <meta property="og:image:height" content={String(OG_IMAGE.height)} />}
+{socialImageSize && <meta property="og:image:width" content={String(socialImageSize.width)} />}
+{socialImageSize && <meta property="og:image:height" content={String(socialImageSize.height)} />}
 <meta property="og:image:alt" content={socialImageAlt} />
 
 <!-- Twitter -->

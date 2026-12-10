@@ -1,5 +1,5 @@
 ---
-import { getImage } from "astro:assets";
+import { SHARE_IMAGE } from "@/lib/share-image";
 import { render } from "astro:content";
 import { Icon } from "astro-icon/components";
 import BaseLayout from "@/layouts/BaseLayout.astro";
@@ -38,7 +38,8 @@ const description =
     ? firstParagraph
     : `${product.name}${product.specs["Capacity"] ? `, ${product.specs["Capacity"].toLowerCase()}` : ""}, from Dusty Bins. Choose your options and ask us for a quote.`);
 
-const socialImage = product.photos[0] ? (await getImage({ src: product.photos[0], format: "jpg", background: "#ffffff", quality: 80, width: Math.min(1200, product.photos[0].width) })).src : undefined;
+// A 1200 x 630 card with the photo on white, built by src/pages/og/.
+const socialImage = product.photos[0] ? `/og/${product.id}.jpg` : undefined;
 
 // No Product schema: Google requires offers, reviews or a rating, and products have no listed price.
 
@@ -51,6 +52,7 @@ const NONE = "None";
   description={description}
   image={socialImage}
   imageAlt={product.name}
+  imageSize={socialImage ? SHARE_IMAGE : undefined}
   schema={[breadcrumbList(trail)]}
 >
   <div class="wrap pt-8">
